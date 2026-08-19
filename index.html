@@ -57,12 +57,12 @@
 			}
 
 			if (quantity == "" || isNaN(quantity) || Number(quantity) <= 0) {
-				showMessage("Please enter a valid quantity.", "error");
+				showMessage("Quantity must be greater than zero", "error");
 				return;
 			}
 
 			if (price == "" || isNaN(price) || Number(price) <= 0) {
-				showMessage("Please enter a valid price.", "error");
+				showMessage("Price must be greater than zero", "error");
 				return;
 			}
 
@@ -144,7 +144,7 @@
 
 		function cancelUpdate() {
 			clearForm();
-			showMessage("", "");
+			showMessage("Update was cancelled.", "info");
 		}
 
 		function deleteItem(index) {
@@ -180,7 +180,7 @@
 			box.innerHTML = text;
 			box.className = type;
 		}
-		
+
 		displayItems();
 	</script>
 </body>
